@@ -1,0 +1,46 @@
+/* Reset y box-sizing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Contenedor principal */
+.contenedor-principal {
+  background: #f2f2f2;
+  padding: 20px;      /* espacio interno */
+  margin: 20px;       /* espacio externo */
+  border: 2px solid #ccc;
+}
+
+/* Caja principal */
+.caja {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border: 2px solid #a855f7;
+}
+
+/* Caja interna */
+.caja-interna {
+  background: #fce7ff;
+  padding: 15px;
+  border: 2px dashed #c157e8;
+  margin-top: 15px;
+}
+
+/* Fila horizontal usando display:flex */
+.fila {
+  display: flex;      
+  gap: 10px;          
+  margin-top: 20px;
+}
+
+/* Cada item de la fila */
+.item {
+  background: #e9d5ff;
+  padding: 15px;
+  border: 1px solid #8b5cf6;
+  flex: 1;          
+  text-align: center;
+}
